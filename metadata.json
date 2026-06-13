@@ -1,0 +1,6 @@
+{
+  "name": "Asisten Administrasi PJ Kelas",
+  "description": "Perkakas asisten AI lengkap untuk Penanggung Jawab (PJ) Kelas dan Koordinator Kelompok guna menyederhanakan administrasi kuliah, rincian tugas, FAQ, notulensi rapat, email dosen, dan materi belajar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
